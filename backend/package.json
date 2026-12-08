@@ -1,0 +1,21 @@
+{
+  "name": "mensageria-segura-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun run typecheck",
+    "typecheck": "tsc --noEmit",
+    "dev": "bun --watch src/server.ts",
+    "start": "bun src/server.ts",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "elysia": "^1.3.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
